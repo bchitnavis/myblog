@@ -1,7 +1,7 @@
 ---
 layout: post
 title: AI Isn't Just Automating Tasks -- It's Restacking the Economy
-date: 2026-12-31 20:00:00 +0000
+date: 2026-08-04 20:00:00 +0000
 author: Bharat Chitnavis
 categories:
 - Technology
@@ -22,7 +22,7 @@ Choudary's core argument is refreshingly clear: **AI's real economic disruption 
 
 ## The Missing Layer: Coordination Without Consensus
 
-History shows that when a new technology lowers the cost of coordinating complex systems, entire industries break apart and reassemble around it. Shipping containers did this to global trade in the 1950s. Barcodes and private satellite networks did it to retail—allowing Walmart to outmaneuver Kmart even though both had access to the exact same scanners.
+History shows that when a new technology lowers the cost of coordinating complex systems, entire industries break apart and reassemble around it. Shipping containers did this to global trade in the 1950s. Barcodes and private satellite networks did it to retail--allowing Walmart to outmaneuver Kmart even though both had access to the exact same scanners.
 
 Until recently, however, most of the knowledge economy resisted that kind of coordination. Real-world work is messy: buried in emails, slide decks, contracts, Slack threads, and unspoken judgment. Traditional software demanded rigid standards before anyone could work together.
 
@@ -40,7 +40,7 @@ For organizations, that means AI isn't really your "next hire." It's your **next
 
 For individual careers, the most sobering takeaway is the divide between working **above the algorithm** and working **below the algorithm**.
 
-You can keep your job title and still lose both pay and autonomy if an algorithm starts pacing your work, measuring your output, and absorbing your know-how into someone else's software. Reactive reskilling -- chasing a shrinking list of tasks AI can't do yet—is a losing race.
+You can keep your job title and still lose both pay and autonomy if an algorithm starts pacing your work, measuring your output, and absorbing your know-how into someone else's software. Reactive reskilling -- chasing a shrinking list of tasks AI can't do yet--is a losing race.
 
 Instead, Choudary suggests tracking **constraints**. When AI makes information and execution abundant, value moves toward what stays scarce:
 
@@ -68,6 +68,7 @@ Those answers will tell you far more about who wins next than any benchmark scor
 ---
 
 *Based on my reading notes for* ***Reshuffle: Who Wins When AI Restacks the Knowledge Economy*** *by Sangeet Paul Choudary.*
+
 
 
 

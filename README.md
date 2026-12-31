@@ -2,7 +2,7 @@
 
 A personal blog exploring thoughts on life, culture, productivity, investing, and more.
 
-**Live Site:** [View on GitHub Pages](https://bchitnavis.github.io/myblog)
+**Live Site:** [chitnavis.com](https://chitnavis.com)
 
 ## About This Blog
 
@@ -10,7 +10,7 @@ Mindful Musings is a space where I share my perspectives on technology, global a
 
 ## Building & Deploying
 
-This blog is built with [Jekyll](https://jekyllrb.com/) and deployed automatically to [GitHub Pages](https://pages.github.com/).
+This blog is built with [Jekyll](https://jekyllrb.com/) and deployed automatically to [Netlify](https://www.netlify.com/), with [Cloudflare](https://www.cloudflare.com/) handling DNS and proxying for `chitnavis.com`.
 
 ### Local Development (Optional)
 
@@ -23,9 +23,9 @@ Then visit `http://localhost:4000` in your browser.
 
 ### Deployment
 
-The site automatically deploys to GitHub Pages via GitHub Actions whenever changes are pushed to the `main` branch.
+Changes pushed to the `main` branch are automatically built and deployed by Netlify using `netlify.toml` (publish directory: `_site`, `JEKYLL_ENV=production`).
 
-> **Legacy note:** A `netlify.toml` is still present in the repository for optional Netlify deploys, but GitHub Pages is now the canonical hosting target.
+Cloudflare sits in front of `chitnavis.com` for DNS and proxying. `www.chitnavis.com` redirects (`301`) to `https://chitnavis.com/`.
 
 ## Adding a New Post
 
@@ -33,23 +33,24 @@ Use the template file at `templates/post-template.md`.
 
 1. Copy it into `_posts/` with a Jekyll filename:
 
-	```bash
-	cp templates/post-template.md _posts/YYYY-MM-DD-your-title.md
-	```
+   ```bash
+   cp templates/post-template.md _posts/YYYY-MM-DD-your-title.md
+   ```
 
 2. Edit front matter values:
-	- `title`
-	- `date`
-	- `categories`
-	- `tags`
+   - `title`
+   - `date`
+   - `categories`
+   - `tags`
 
 3. Write your content below the front matter.
 
-4. Commit and push to `main` to publish via GitHub Pages.
+4. Commit and push to `main` to publish via Netlify.
 
 ## Technologies
 
 - **Generator:** Jekyll 4.3.2
 - **Theme:** Minimal Mistakes
-- **Hosting:** GitHub Pages
+- **Hosting:** Netlify
+- **DNS / Proxy:** Cloudflare
 - **Repository:** GitHub

@@ -1,17 +1,17 @@
 ---
 layout: post
-title: "Open to Work in the Age of AI: From Efficiency to Human Innovation"
+title: 'Open to Work in the Age of AI: From Efficiency to Human Innovation'
 date: 2026-04-26 10:00:00 +0000
 author: Bharat Chitnavis
 categories:
-  - Career
-  - Books
+- Career
+- Books
 tags:
-  - AI
-  - future of work
-  - leadership
-  - career strategy
-  - book notes
+- AI
+- future of work
+- leadership
+- career strategy
+- book notes
 ---
 
 For centuries, modern work has revolved around one simple formula: **more, better, faster**. We rewarded technical efficiency, sorted people into rigid collars, defined jobs by fixed titles, and treated careers like straight ladders.
@@ -75,3 +75,4 @@ What I appreciated most about *Open to Work* is its refusal to choose between bl
 ---
 
 *Based on my reading notes for* ***Open to Work: How to Get Ahead in the Age of AI*** *by Ryan Roslansky and Aneesh Raman.*
+

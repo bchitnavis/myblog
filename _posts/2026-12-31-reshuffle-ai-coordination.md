@@ -1,7 +1,7 @@
 ---
 layout: post
 title: AI Isn't Just Automating Tasks -- It's Restacking the Economy
-date: 2026-08-04 20:00:00 +0000
+date: 2025-08-04 20:00:00 +0000
 author: Bharat Chitnavis
 categories:
 - Technology
@@ -68,6 +68,7 @@ Those answers will tell you far more about who wins next than any benchmark scor
 ---
 
 *Based on my reading notes for* ***Reshuffle: Who Wins When AI Restacks the Knowledge Economy*** *by Sangeet Paul Choudary.*
+
 
 
 
